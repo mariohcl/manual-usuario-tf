@@ -1,0 +1,828 @@
+<head>
+  <meta charset="utf-8" />
+  <title>Manual de Uso · Ticket-F</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="shortcut icon" href="img/favicon.png">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  
+</head>
+
+<body>
+  <header>
+    <div class="inner">
+      <div class="logo">
+        <img src="img/logo-ticketef.png" alt="" class="logo-img">
+        <div>
+          <div class="logo-text-title">Ticket-F · Docs</div>
+          <div class="logo-text-subtitle">Manual de Uso v1.0</div>
+        </div>
+      </div>
+      <div class="header-meta">
+        <div class="pill">Actualizado 2025</div>
+      </div>
+    </div>
+
+        <!-- 🔵 Barra de progreso de scroll -->
+    <div class="scroll-progress">
+        <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-title">Manual de Usuario Ticket-F</div>
+        <div class="sidebar-subtitle">Usa el índice para ir directo a cada tema.</div>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Visión general</div>
+        <ul class="nav-list">
+          <li><a href="#intro" class="nav-link active">1. ¿Qué es Ticket-F?</a></li>
+          <li><a href="#roles" class="nav-link">2. Perfiles y qué ve cada uno</a></li>
+          <li><a href="#publico-acceso" class="nav-link">3. Home y login público</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Super Admin</div>
+        <ul class="nav-list">
+          <li><a href="#super-menu" class="nav-link">4. Menú superior</a></li>
+          <li><a href="#super-cuentas" class="nav-link">5. Cuentas y admins</a></li>
+          <li><a href="#panel-cuenta" class="nav-link">6. Panel de cuenta</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Admin de cuenta</div>
+        <ul class="nav-list">
+          <li><a href="#eventos" class="nav-link">7. Eventos y tickets</a></li>
+          <li><a href="#analitica" class="nav-link">8. Analítica y finanzas</a></li>
+          <li><a href="#ordenes" class="nav-link">9. Órdenes y asistentes</a></li>
+          <li><a href="#descuentos" class="nav-link">10. Descuentos</a></li>
+          <li><a href="#validador" class="nav-link">11. Validador</a></li>
+          <li><a href="#premium" class="nav-link">12. Paneles premium</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Funciones comunes</div>
+        <ul class="nav-list">
+          <li><a href="#perfil" class="nav-link">13. Mi perfil</a></li>
+          <li><a href="#mis-tickets" class="nav-link">14. Mis tickets</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-section">
+        <div class="nav-section-title">Usuario comprador</div>
+        <ul class="nav-list">
+          <li><a href="#comprador-flujo" class="nav-link">15. Flujo de compra</a></li>
+          <li><a href="#comprador-cuenta" class="nav-link">16. Cuenta y ticket</a></li>
+        </ul>
+      </div>
+
+
+    </aside>
+
+    <!-- MAIN -->
+    <main id="content">
+      <div class="hero-eyebrow">Guía práctica</div>
+      <h1 class="hero-title"><span>Ticket-F</span> · manual para personas no técnicas</h1>
+      <p class="hero-subtitle">
+        Explica, con lenguaje simple, cómo usar Ticket-F como
+        <strong>Super Admin</strong>, <strong>Admin de cuenta</strong> y
+        <strong>usuario comprador</strong>. Incluye no sólo qué hacer, sino
+        también por qué existe cada pantalla.
+      </p>
+      <div class="hero-meta">
+        <div class="hero-meta-item">Enfoque: eventos B2B y acreditación.</div>
+        <div class="hero-meta-item">Ideal para equipos comerciales, producción y soporte.</div>
+      </div>
+
+      <!-- 1. INTRO -->
+      <section class="section" id="intro">
+        <h2>1. ¿Qué es Ticket-F? <span class="section-tag">Visión general</span></h2>
+        <p>
+          Ticket-F es una plataforma web para gestionar eventos: crear ferias o
+          congresos, vender tickets, controlar el acceso de las personas y
+          obtener reportes claros de asistencia y ventas.
+        </p>
+        <div class="callout callout-why">
+          <strong>¿Por qué usar Ticket-F?</strong><br />
+          Porque concentra todo el ciclo del asistente en un solo lugar:
+          compra de ticket, ingreso al evento y reportes finales, evitando
+          planillas manuales y múltiples sistemas.
+        </div>
+        <p>
+          La información se organiza en <strong>cuentas de cliente</strong>
+          (por ejemplo, la empresa organizadora) y, dentro de cada cuenta,
+          en <strong>eventos</strong>. Cada evento define sus propios
+          <strong>tipos de ticket</strong> y reportes.
+        </p>
+      </section>
+
+      <!-- 2. ROLES -->
+      <section class="section" id="roles">
+        <h2>2. Perfiles y qué ve cada uno <span class="section-tag">Roles</span></h2>
+        <p>
+          Para mantener la información ordenada y segura, no todas las personas
+          ven lo mismo al entrar a Ticket-F. Hay tres perfiles principales:
+        </p>
+
+        <div class="role-card-grid">
+          <div class="role-card">
+            <div class="chip"><span class="chip-dot"></span> Vista global</div>
+            <h3>Super Admin</h3>
+            <p>
+              Usuario interno de Ticket-F. Administra todas las cuentas y puede
+              entrar al panel de cualquiera de ellas.
+            </p>
+            <ul>
+              <li>Crea cuentas de cliente.</li>
+              <li>Asigna administradores a esas cuentas.</li>
+              <li>Puede revisar eventos y reportes de todas las empresas.</li>
+            </ul>
+          </div>
+
+          <div class="role-card">
+            <div class="chip"><span class="chip-dot"></span> Dueño de la cuenta</div>
+            <h3>Admin de cuenta</h3>
+            <p>
+              Persona dentro de la empresa cliente responsable de sus eventos.
+            </p>
+            <ul>
+              <li>Crea y edita eventos de la cuenta.</li>
+              <li>Configura tipos de ticket, precios y descuentos.</li>
+              <li>Ve órdenes, asistentes y usa el validador.</li>
+            </ul>
+          </div>
+
+          <div class="role-card">
+            <div class="chip"><span class="chip-dot"></span> Usuario comprador</div>
+            <h3>Usuario final</h3>
+            <p>
+              Personas que compran tickets y, si quieren, se crean una cuenta
+              para ver sus tickets.
+            </p>
+            <ul>
+              <li>Compra tickets desde la web pública del evento.</li>
+              <li>Puede asociar las compras a una cuenta con su correo.</li>
+              <li>Desde “Mi perfil &gt; Mis tickets” ve y descarga sus tickets.</li>
+            </ul>
+          </div>
+        </div>
+
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Función</th>
+              <th>Super Admin</th>
+              <th>Admin de cuenta</th>
+              <th>Usuario comprador</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Crear cuentas (clientes)</td>
+              <td>✅</td>
+              <td>❌</td>
+              <td>❌</td>
+            </tr>
+            <tr>
+              <td>Crear eventos</td>
+              <td>✅</td>
+              <td>✅</td>
+              <td>❌</td>
+            </tr>
+            <tr>
+              <td>Ver órdenes y asistentes</td>
+              <td>✅</td>
+              <td>✅</td>
+              <td>❌</td>
+            </tr>
+            <tr>
+              <td>Usar validador de tickets</td>
+              <td>✅</td>
+              <td>✅</td>
+              <td>❌</td>
+            </tr>
+            <tr>
+              <td>Ver y descargar sus propios tickets</td>
+              <td>❌</td>
+              <td>❌</td>
+              <td>✅</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- 3. HOME + LOGIN PÚBLICO -->
+      <section class="section" id="publico-acceso">
+        <h2>3. Home del sitio y login <span class="section-tag">Acceso</span></h2>
+        <p>
+          El home presenta Ticket-F como servicio y permite entrar a la zona
+          de login, desde donde acceden Super Admin, Admin de cuenta y usuarios
+          registrados.
+        </p>
+
+        <!-- Imagen: HOME DEL SITIO -->
+        <div class="figure-doc">
+          <img src="img/home-sitio.png" alt="Home público de Ticket-F" />
+          <div class="figure-caption">
+            Figura 1. Home público de Ticket-F. Desde aquí se navega a “Iniciar sesión”.
+          </div>
+        </div>
+
+        <!-- Imagen: LOGIN DEL SITIO -->
+        <div class="figure-doc">
+          <img src="img/login-sitio.png" alt="Pantalla de login de Ticket-F" />
+          <div class="figure-caption">
+            Figura 2. Pantalla de inicio de sesión única: el sistema detecta el
+            tipo de usuario y muestra los menús correspondientes.
+          </div>
+        </div>
+
+        <div class="callout callout-why">
+          <strong>¿Por qué un solo login?</strong><br />
+          Para simplificar la experiencia. No hay que recordar distintos
+          enlaces: el sistema reconoce qué tipo de usuario eres y te muestra
+          lo que corresponde.
+        </div>
+      </section>
+
+      <!-- 4. MENÚ SUPER ADMIN -->
+      <section class="section" id="super-menu">
+        <h2>4. Menú superior de Super Admin <span class="section-tag">Vista interna</span></h2>
+        <p>
+          Al entrar como <strong>Super Admin</strong> aparece una barra superior
+          con accesos especiales como <em>Cambiar de cuenta</em> y
+          <em>SUPER · Cuentas</em>.
+        </p>
+
+        <div class="figure-doc">
+          <img src="img/superadmin-menu.png" alt="Menú superior de Super Admin" />
+          <div class="figure-caption">
+            Figura 3. Menú para Super Admin: permite cambiar de cuenta, crear
+            y administrar cuentas, ir al panel, ver órdenes y acceder al validador.
+          </div>
+        </div>
+
+        <ul>
+          <li><strong>Cambiar de cuenta:</strong> entrar como Admin a cualquier cuenta cliente.</li>
+          <li><strong>SUPER · Cuentas:</strong> crear y administrar cuentas de clientes.</li>
+          <li><strong>Panel:</strong> panel de administración de la cuenta actual.</li>
+          <li><strong>Órdenes:</strong> listado de órdenes asociadas a la cuenta/evento en uso.</li>
+          <li><strong>Validador:</strong> módulo para leer y “quemar” tickets.</li>
+          <li><strong>Mi perfil:</strong> datos personales del usuario logueado.</li>
+        </ul>
+
+        <div class="callout callout-why">
+          <strong>¿Por qué existe “Cambiar de cuenta”?</strong><br />
+          Porque el equipo interno de Ticket-F suele apoyar a varias empresas.
+          Esta opción evita tener que usar usuarios distintos para cada una.
+        </div>
+      </section>
+
+      <!-- 5. SUPER · CUENTAS -->
+      <section class="section" id="super-cuentas">
+        <h2>5. Cuentas y asignación de Admins <span class="section-tag">Super Admin</span></h2>
+        <p>
+          Desde <strong>SUPER · Cuentas</strong> se ven todas las empresas que
+          usan Ticket-F y se crean nuevas cuentas.
+        </p>
+
+        <div class="figure-doc">
+          <img src="img/super-cuentas-listado.png" alt="Listado de cuentas en SUPER · Cuentas" />
+          <div class="figure-caption">
+            Figura 4. Listado de cuentas con acciones para desactivar, editar,
+            ver y asignar administradores.
+          </div>
+        </div>
+
+        <h3>5.1. Crear una cuenta</h3>
+        <ol class="step-list">
+          <li>Ir a <strong>SUPER · Cuentas</strong> desde el menú superior.</li>
+          <li>Hacer clic en <strong>Crear cuenta</strong>.</li>
+          <li>Completar los datos básicos de la empresa (nombre, país, plan, etc.).</li>
+          <li>Guardar. La cuenta aparecerá en el listado.</li>
+        </ol>
+
+        <div class="figure-doc">
+          <img src="img/crear-cuenta.png" alt="Formulario de nueva cuenta" />
+          <div class="figure-caption">
+            Figura 5. Formulario para crear una cuenta de cliente. Cada cuenta
+            agrupa sus propios eventos y reportes.
+          </div>
+        </div>
+
+        <div class="callout callout-why">
+          <strong>¿Por qué se separa por cuenta?</strong><br />
+          Para que la información de cada cliente esté aislada: eventos, tickets
+          y reportes de una empresa no se mezclan con los de otra.
+        </div>
+
+        <h3>5.2. Asignar un Admin</h3>
+        <p>
+          Tras crear la cuenta, se abre la ficha donde se puede asignar un
+          <strong>ADMIN</strong> responsable.
+        </p>
+
+        <div class="figure-doc">
+          <img src="img/asignar-admin-cuenta.png" alt="Asignar admin a una cuenta" />
+          <div class="figure-caption">
+            Figura 6. Ficha de la cuenta con botón “Asignar ADMIN” para definir
+            quién gestionará los eventos de esa empresa.
+          </div>
+        </div>
+
+        <div class="figure-doc">
+          <img src="img/form-asignar-admin.png" alt="Formulario de datos del Admin" />
+          <div class="figure-caption">
+            Figura 7. Formulario con los datos de la persona que será Admin
+            de la cuenta.
+          </div>
+        </div>
+
+        <h3>5.3. Ver y editar Admins</h3>
+        <p>
+          El enlace <strong>Ver admins</strong> muestra todas las personas
+          asociadas como administradoras de esa cuenta.
+        </p>
+
+        <div class="figure-doc">
+          <img src="img/listado-admins.png" alt="Listado de administradores de la cuenta" />
+          <div class="figure-caption">
+            Figura 8. Listado de Admins: se pueden editar datos o eliminar el
+            acceso de alguien que ya no deba administrar la cuenta.
+          </div>
+        </div>
+
+        <div class="callout callout-danger">
+          <strong>Importante:</strong> eliminar un Admin no borra los eventos
+          ni las órdenes, pero esa persona pierde acceso. Úsalo sólo cuando
+          esté claro que ya no debe entrar al sistema.
+        </div>
+      </section>
+
+      <!-- 6. PANEL CUENTA -->
+      <section class="section" id="panel-cuenta">
+        <h2>6. Panel de cuenta y eventos <span class="section-tag">Super Admin · Admin</span></h2>
+        <p>
+          Al entrar a una cuenta (ya sea como Admin directo o usando
+          “Cambiar de cuenta”) se muestra el <strong>Panel de Administración</strong>.
+        </p>
+
+        <div class="figure-doc">
+          <img src="img/panel-cuenta.png" alt="Panel de administración de la cuenta" />
+          <div class="figure-caption">
+            Figura 9. Panel de la cuenta: accesos rápidos a eventos, órdenes,
+            descuentos, validador y reportes.
+          </div>
+        </div>
+
+        <p>
+          Desde el panel se accede al listado de <strong>Eventos</strong>, donde
+          se ven todas las ferias o actividades asociadas a esa empresa.
+        </p>
+
+        <div class="figure-doc">
+          <img src="img/listado-eventos.png" alt="Listado de eventos de la cuenta" />
+          <div class="figure-caption">
+            Figura 10. Listado de eventos: desde aquí se entra a cada evento
+            para configurar tickets, ver analítica o revisar órdenes.
+          </div>
+        </div>
+
+        <div class="callout callout-why">
+          <strong>¿Por qué se trabaja “por evento”?</strong><br />
+          Porque cada feria tiene fechas, recintos, tipos de ticket y objetivos
+          propios. Ver todo separado ayuda a analizar y operar cada evento
+          con claridad.
+        </div>
+      </section>
+
+      <!-- 7. EVENTOS Y TIPOS DE TICKET -->
+      <section class="section" id="eventos">
+        <h2>7. Eventos y tipos de ticket <span class="section-tag">Admin de cuenta</span></h2>
+
+        <h3>7.1. Ver tipos de ticket de un evento</h3>
+        <p>
+          Dentro de cada evento hay distintos <strong>tipos de ticket</strong>
+          (General, Invitación, Estacionamiento, etc.). El botón “Tipos de ticket”
+          muestra el listado.
+        </p>
+
+        <div class="figure-doc">
+          <img src="img/listado-tipos-ticket.png" alt="Listado de tipos de ticket del evento" />
+          <div class="figure-caption">
+            Figura 11. Tipos de ticket configurados para el evento. Cada tipo
+            controla precio, stock y condiciones de venta.
+          </div>
+        </div>
+
+        <h3>7.2. Crear o editar un tipo de ticket</h3>
+        <p>
+          Al crear o editar un tipo de ticket se muestran campos como nombre,
+          precio, stock y periodo de venta.
+        </p>
+
+        <div class="figure-doc">
+          <img src="img/crear-tipo-ticket.png" alt="Formulario para crear un tipo de ticket" />
+          <div class="figure-caption">
+            Figura 12. Detalle del tipo de ticket: cada campo afecta cómo se
+            ofrecerá ese ticket al público.
+          </div>
+        </div>
+
+        <ul>
+          <li><strong>Nombre:</strong> texto visible para el comprador.</li>
+          <li><strong>Código interno:</strong> identificador para reportes.</li>
+          <li><strong>Precio y moneda:</strong> valor a cobrar por unidad.</li>
+          <li><strong>Stock:</strong> máximo de tickets vendibles de ese tipo.</li>
+          <li><strong>Fechas de venta:</strong> desde cuándo y hasta cuándo aparece disponible.</li>
+          <li><strong>Activo:</strong> permite esconder un tipo de ticket sin borrarlo.</li>
+        </ul>
+
+        <div class="callout callout-why">
+          <strong>¿Por qué definir stock y fechas?</strong><br />
+          Para evitar sobreventas y controlar campañas: algunos tickets sólo
+          se venden hasta cierta fecha o en cantidades limitadas.
+        </div>
+      </section>
+
+      <!-- 8. ANALÍTICA Y REPORTE FINANCIERO -->
+      <section class="section" id="analitica">
+        <h2>8. Analítica y reporte financiero <span class="section-tag">Seguimiento</span></h2>
+
+        <h3>8.1. Analítica del evento</h3>
+        <p>
+          La vista de <strong>Analítica</strong> muestra cómo se está
+          comportando el evento en términos de tickets enviados, validados
+          y anulados.
+        </p>
+
+        <div class="figure-doc">
+          <img src="img/analitica-evento.png" alt="Pantalla de analítica del evento" />
+          <div class="figure-caption">
+            Figura 13. Analítica del evento: indicadores resumidos y gráfico
+            por tipo de ticket.
+          </div>
+        </div>
+
+        <p>Indicadores clave:</p>
+        <ul>
+          <li><strong>Enviados:</strong> tickets emitidos.</li>
+          <li><strong>Validados:</strong> tickets que se leyeron en el validador.</li>
+          <li><strong>Anulados:</strong> tickets cancelados o dados de baja.</li>
+          <li><strong>Asistencia %:</strong> proporción de validados sobre enviados.</li>
+        </ul>
+
+        <p>Acciones frecuentes:</p>
+        <ul>
+          <li>Descargar lista de asistentes (CSV).</li>
+          <li>Descargar informe en PDF.</li>
+          <li>Abrir reporte financiero.</li>
+        </ul>
+
+        <div class="callout callout-why">
+          <strong>¿Por qué separar analítica y finanzas?</strong><br />
+          Analítica habla de personas (cuánta gente fue). Finanzas habla de
+          dinero (cuánto se facturó). Son miradas distintas pero complementarias.
+        </div>
+
+        <h3>8.2. Reporte financiero</h3>
+        <p>
+          El <strong>reporte financiero</strong> resume los montos de cada tipo
+          de ticket y el total económico del evento.
+        </p>
+
+        <div class="figure-doc">
+          <img src="img/reporte-financiero.png" alt="Reporte financiero del evento" />
+          <div class="figure-caption">
+            Figura 14. Resumen financiero: total recaudado, descuentos y
+            desglose por tipo de ticket.
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. ÓRDENES -->
+      <section class="section" id="ordenes">
+        <h2>9. Órdenes y asistentes <span class="section-tag">Operación</span></h2>
+        <p>
+          Cada compra genera una <strong>orden</strong>. Una orden puede contener
+          uno o varios tickets.
+        </p>
+
+        <div class="figure-doc">
+          <img src="img/panel-ordenes.png" alt="Listado de órdenes" />
+          <div class="figure-caption">
+            Figura 15. Listado de órdenes del evento: se puede filtrar por
+            código, comprador, mail, estado y fecha.
+          </div>
+        </div>
+
+        <p>
+          Desde el detalle de la orden se ven los tickets, el QR y los datos
+          del comprador.
+        </p>
+
+        <div class="figure-doc">
+          <img src="img/detalle-orden.png" alt="Detalle de una orden con su ticket" />
+          <div class="figure-caption">
+            Figura 16. Detalle de la orden: clave para soporte y acreditación
+            cuando alguien tiene dudas sobre su compra.
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. DESCUENTOS -->
+      <section class="section" id="descuentos">
+        <h2>10. Descuentos <span class="section-tag">Promoción</span></h2>
+        <p>
+          El panel de <strong>Descuentos</strong> permite crear y administrar
+          códigos promocionales que luego pueden usarse en distintos eventos
+          de la misma cuenta.
+        </p>
+
+        <div class="figure-doc">
+          <img src="img/panel-descuentos.png" alt="Panel de descuentos" />
+          <div class="figure-caption">
+            Figura 17. Listado de descuentos: código, tipo, valor y vigencia.
+          </div>
+        </div>
+
+        <div class="figure-doc">
+          <img src="img/crear-descuento.png" alt="Formulario de creación de descuento" />
+          <div class="figure-caption">
+            Figura 18. Formulario para crear un nuevo descuento y definir
+            sus condiciones.
+          </div>
+        </div>
+
+        <div class="callout callout-why">
+          <strong>¿Por qué no crear descuentos directamente en cada evento?</strong><br />
+          Porque muchas veces un mismo código se usa en varias ferias. Tenerlos
+          centralizados evita duplicados y cambios inconsistentes.
+        </div>
+      </section>
+
+      <!-- 11. VALIDADOR -->
+      <section class="section" id="validador">
+        <h2>11. Validador de tickets <span class="section-tag">Acreditación</span></h2>
+        <p>
+          El <strong>validador</strong> se utiliza en los accesos al evento
+          para revisar que el ticket sea válido y marcarlo como usado.
+        </p>
+
+        <div class="figure-doc">
+          <img src="img/validador.png" alt="Pantalla del validador de tickets" />
+          <div class="figure-caption">
+            Figura 19. Validador: permite pegar el código, usar la cámara o
+            un lector externo para leer el QR.
+          </div>
+        </div>
+
+        <ul>
+          <li><strong>Pegando el código:</strong> desde un mail o planilla.</li>
+          <li><strong>Escanear con cámara:</strong> la app detecta el QR en pantalla.</li>
+          <li><strong>Lector externo:</strong> actúa como teclado, escribiendo el código en el campo.</li>
+        </ul>
+
+        <div class="callout callout-why">
+          <strong>¿Por qué “quemar” el ticket?</strong><br />
+          Porque así queda constancia de que esa persona ya entró. Esto alimenta
+          los reportes de asistencia y evita que un mismo ticket se use más
+          de una vez.
+        </div>
+      </section>
+
+      <!-- 12. PREMIUM -->
+      <section class="section" id="premium">
+        <h2>12. Paneles premium (segunda etapa) <span class="section-tag">Opcional</span></h2>
+        <p>
+          Algunas cuentas pueden tener acceso a módulos como
+          <strong>Live Heatmap</strong> o <strong>Reportes Premium</strong>.
+        </p>
+
+        <div class="figure-doc">
+          <img src="img/live-heatmap.png" alt="Módulo Live Heatmap" />
+          <div class="figure-caption">
+            Figura 20. Live Heatmap: pensado para mostrar en tiempo real el
+            movimiento de validaciones (segundas etapas del proyecto).
+          </div>
+        </div>
+
+        <div class="figure-doc">
+          <img src="img/reportes-premium.png" alt="Módulo de reportes premium" />
+          <div class="figure-caption">
+            Figura 21. Reportes Premium: plantillas avanzadas para análisis
+            más profundo de ventas y asistencias.
+          </div>
+        </div>
+
+        <div class="callout callout-note">
+          Si ves estas opciones deshabilitadas o vacías, no es un error: significa
+          que la cuenta aún no tiene activados estos módulos o están en desarrollo.
+        </div>
+      </section>
+
+      <!-- 13. MI PERFIL -->
+      <section class="section" id="perfil">
+        <h2>13. Mi perfil <span class="section-tag">Datos personales</span></h2>
+        <p>
+          La sección <strong>Mi perfil</strong> está disponible para cualquier
+          usuario logueado y muestra sus datos personales.
+        </p>
+
+        <div class="figure-doc">
+          <img src="img/mi-perfil.png" alt="Pantalla Mi perfil" />
+          <div class="figure-caption">
+            Figura 22. Mi perfil: datos básicos y pestañas adicionales como
+            “Mis tickets”.
+          </div>
+        </div>
+
+        <div class="callout callout-why">
+          <strong>¿Por qué se pide tanta información?</strong><br />
+          Porque luego es útil para segmentar y entender mejor al público:
+          empresa, rubro, ciudad, etc. Todo eso alimenta reportes y decisiones.
+        </div>
+      </section>
+
+      <!-- 14. MIS TICKETS -->
+      <section class="section" id="mis-tickets">
+        <h2>14. Mis tickets <span class="section-tag">Vista personal</span></h2>
+        <p>
+          Dentro de <strong>Mi perfil</strong> la pestaña “Mis tickets” muestra
+          todos los tickets asociados al correo del usuario.
+        </p>
+
+        <div class="figure-doc">
+          <img src="img/mis-tickets.png" alt="Pestaña Mis tickets" />
+          <div class="figure-caption">
+            Figura 23. Mis tickets: permite volver a descargar o mostrar en
+            pantalla los tickets comprados.
+          </div>
+        </div>
+      </section>
+
+      <!-- 15. FLUJO COMPRADOR -->
+      <section class="section" id="comprador-flujo">
+        <h2>15. Flujo de compra del usuario <span class="section-tag">Público</span></h2>
+        <p>
+          El flujo de compra está diseñado para que cualquier persona pueda
+          adquirir un ticket sin conocimientos técnicos.
+        </p>
+
+        <h3>15.1. Página del evento</h3>
+        <div class="figure-doc">
+          <img src="img/evento-publico.png" alt="Página pública del evento" />
+          <div class="figure-caption">
+            Figura 24. Página pública del evento con descripción y botón para
+            iniciar la compra.
+          </div>
+        </div>
+
+        <h3>15.2. Selección de tickets</h3>
+        <div class="figure-doc">
+          <img src="img/seleccion-tickets.png" alt="Pantalla de selección de tickets" />
+          <div class="figure-caption">
+            Figura 25. Selección de tipo y cantidad de tickets, con campo para
+            aplicar un código de descuento.
+          </div>
+        </div>
+
+        <h3>15.3. Datos del asistente</h3>
+        <div class="figure-doc">
+          <img src="img/form-datos-asistente.png" alt="Formulario de datos del asistente" />
+          <div class="figure-caption">
+            Figura 26. Formulario donde se ingresan los datos que quedarán
+            asociados al ticket.
+          </div>
+        </div>
+
+        <h3>15.4. Pago Webpay</h3>
+        <div class="figure-doc">
+          <img src="img/webpay.png" alt="Pantalla Webpay" />
+          <div class="figure-caption">
+            Figura 27. Plataforma de pago Webpay. 
+          </div>
+        </div>
+      </section>
+
+      <h3>15.5. Pago Webpay - Exitoso</h3>
+        <div class="figure-doc">
+          <img src="img/pago.png" alt="Pantalla Webpay" />
+          <div class="figure-caption">
+            Figura 27-b. Plataforma de pago Webpay. Si el pago es exitoso, la orden se genera.
+            Si el pago se rechaza, el ticket no se genera.
+          </div>
+        </div>
+      </section>
+
+      <!-- 16. CUENTA COMPRADOR -->
+      <section class="section" id="comprador-cuenta">
+        <h2>16. Cuenta del comprador y ticket <span class="section-tag">Usuario logueado</span></h2>
+        <p>
+          Después de comprar, el usuario puede crear una cuenta con el mismo
+          correo. Así verá sus tickets en “Mi perfil”.
+        </p>
+
+        <div class="figure-doc">
+          <img src="img/crear-cuenta-usuario.png" alt="Crear cuenta de usuario" />
+          <div class="figure-caption">
+            Figura 28. Formulario para crear una cuenta con el correo del comprador.
+          </div>
+        </div>
+
+        <div class="figure-doc">
+          <img src="img/ticket-comprado-perfil.png" alt="Ticket comprado en perfil" />
+          <div class="figure-caption">
+            Figura 29. Ticket comprado visible en el perfil del usuario, listo
+            para mostrar el día del evento.
+          </div>
+        </div>
+
+        <div class="callout callout-why">
+          <strong>¿Por qué vincular compras a una cuenta?</strong><br />
+          Para que el usuario pueda encontrar todos sus tickets en un solo
+          lugar, sin depender de buscar correos antiguos.
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <span>Ticket-F · Manual de Uso</span>
+    <span>Si algo difiere de la plataforma en producción, prioriza siempre lo que veas en línea.</span>
+  </footer>
+
+    <script>
+        const sections = document.querySelectorAll("main .section");
+        const navLinks = document.querySelectorAll(".nav-link");
+        const progressBar = document.getElementById("scroll-progress-bar");
+
+        function updateActiveLink() {
+            let current = "";
+            sections.forEach((section) => {
+            const offset = section.offsetTop - 130;
+            if (window.pageYOffset >= offset) {
+                current = section.getAttribute("id");
+            }
+            });
+
+            navLinks.forEach((link) => {
+            link.classList.remove("active");
+            if (link.getAttribute("href") === "#" + current) {
+                link.classList.add("active");
+            }
+            });
+        }
+
+        function updateScrollProgress() {
+            const scrollTop =
+            window.pageYOffset || document.documentElement.scrollTop;
+            const docHeight =
+            document.documentElement.scrollHeight - window.innerHeight;
+            const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+            if (progressBar) {
+            progressBar.style.width = progress + "%";
+            }
+        }
+
+        function handleScroll() {
+            updateActiveLink();
+            updateScrollProgress();
+        }
+
+        window.addEventListener("scroll", handleScroll);
+        // Llamada inicial para dejar la barra en su lugar si se abre en medio de la página
+        handleScroll();
+
+        // Scroll suave al hacer clic en el índice
+        navLinks.forEach((link) => {
+            link.addEventListener("click", (e) => {
+            e.preventDefault();
+            const id = link.getAttribute("href").substring(1);
+            const target = document.getElementById(id);
+            if (target) {
+                window.scrollTo({
+                top: target.offsetTop - 90,
+                behavior: "smooth",
+                });
+            }
+            });
+        });
+    </script>
+
+</body>
+</html>
